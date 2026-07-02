@@ -1,0 +1,4 @@
+Change Component Designator: OldDesignator=P? NewDesignator=P1
+Change Component Designator: OldDesignator=P? NewDesignator=P2
+Added Member To Class: ClassName=Sheet1 Member=Component P2 IN
+Added Room: Name=Sheet1
